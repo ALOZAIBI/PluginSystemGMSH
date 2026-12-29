@@ -1,4 +1,7 @@
+#Plugin stuff
 The pluginsystem is found in the mine directory. To run GMSH with the plugin system run the main.cpp file inside the mine directory
+
+#Gmsh
 
 This is Gmsh, an automatic three-dimensional finite element mesh generator with
 built-in pre- and post-processing facilities.
